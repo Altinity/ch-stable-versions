@@ -60,8 +60,8 @@
     {"code": "26.3.60.10002.altinitystable", "name": "26.3.60.10002 Altinity Stable", "repo": "altinity/clickhouse-server"},
     {"code": "26.3.75.5",                 "name": "26.3.75.5 ClickHouse LTS","repo": "clickhouse/clickhouse-server"},    
     {"code": "26.6.8.20004.altinityantalya", "name": "26.6.8.20004 Altinity Antalya", "repo": "altinity/clickhouse-server"},      
-    {"code": "26.8.51.4",                 "name": "26.8.51.4 ClickHouse LTS","repo": "clickhouse/clickhouse-server"},
-    {"code": "26.11.5.8",                 "name": "26.11.5.8","repo": "clickhouse/clickhouse-server"}
+    {"code": "26.8.53.10",                "name": "26.8.53.10 ClickHouse LTS","repo": "clickhouse/clickhouse-server"},
+    {"code": "26.11.8.18",                "name": "26.11.8.18","repo": "clickhouse/clickhouse-server"}
   ],
   "swarm": [
     {"code": "26.6.8.20002.altinityantalya", "name": "latest"}
