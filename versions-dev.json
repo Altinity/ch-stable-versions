@@ -65,6 +65,6 @@
     {"code": "26.11.8.18",                "name": "26.11.8.18","repo": "clickhouse/clickhouse-server"}
   ],
   "swarm": [
-    {"code": "26.6.8.20002.altinityantalya", "name": "latest"}
+    {"code": "26.8.39.20001.altinityantalya", "name": "latest"}
   ]
 }
