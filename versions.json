@@ -54,15 +54,15 @@
     {"code": "25.3.14.10003.altinitystable", "name": "25.3.14.10003 Altinity Stable", "repo": "altinity/clickhouse-server"},
     {"code": "25.6.13.41",                "name": "25.6.13.41","repo": "clickhouse/clickhouse-server"},
     {"code": "25.8.33.20004.altinityantalya", "name": "25.8.33.20004 Altinity Antalya", "repo": "altinity/clickhouse-server"},
-    {"code": "25.8.33.10003.altinitystable",  "name": "25.8.33.10003 Altinity Stable", "repo": "altinity/clickhouse-server"},
+    {"code": "25.8.33.10004.altinitystable",  "name": "25.8.33.10004 Altinity Stable", "repo": "altinity/clickhouse-server"},
     {"code": "25.8.33.6",                 "name": "25.8.33.6 ClickHouse LTS","repo": "clickhouse/clickhouse-server"},
-    {"code": "26.3.60.20002.altinityantalya", "name": "26.3.60.20002 Altinity Antalya", "repo": "altinity/clickhouse-server"},    
-    {"code": "26.3.60.10002.altinitystable", "name": "26.3.60.10002 Altinity Stable", "repo": "altinity/clickhouse-server"},
-    {"code": "26.3.75.5",                 "name": "26.3.75.5 ClickHouse LTS","repo": "clickhouse/clickhouse-server"},    
+    {"code": "26.3.77.20001.altinityantalya", "name": "26.3.77.20001 Altinity Antalya", "repo": "altinity/clickhouse-server"},    
+    {"code": "26.3.77.10001.altinitystable", "name": "26.3.77.10001 Altinity Stable", "repo": "altinity/clickhouse-server"},
+    {"code": "26.3.77.6",                 "name": "26.3.77.6 ClickHouse LTS","repo": "clickhouse/clickhouse-server"},    
     {"code": "26.6.8.20004.altinityantalya", "name": "26.6.8.20004 Altinity Antalya", "repo": "altinity/clickhouse-server"},      
     {"code": "26.8.39.20001.altinityantalya", "name": "26.8.39.20001 Altinity Antalya", "repo": "altinity/clickhouse-server"},          
-    {"code": "26.8.53.10",                "name": "26.8.53.10 ClickHouse LTS","repo": "clickhouse/clickhouse-server"},
-    {"code": "26.11.8.18",                "name": "26.11.8.18","repo": "clickhouse/clickhouse-server"}
+    {"code": "26.8.67.13",                "name": "26.8.67.13 ClickHouse LTS","repo": "clickhouse/clickhouse-server"},
+    {"code": "26.11.22.26",               "name": "26.11.22.26","repo": "clickhouse/clickhouse-server"}
   ],
   "swarm": [
     {"code": "26.8.39.20001.altinityantalya", "name": "latest"}
